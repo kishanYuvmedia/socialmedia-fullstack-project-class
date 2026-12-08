@@ -1,4 +1,6 @@
-const User = require('../controllers/userController'); 
-module.exports={
-    userController:User,
+const User = require('./userController'); 
+// const Post = require('../controllers/postController'); 
+module.exports= {
+    userController: User,
+    // postController: Post
 }
